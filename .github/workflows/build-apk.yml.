@@ -1,0 +1,8 @@
+unzip DocuFilmAI-source.zip && cd docufilm-ai
+git init -b main
+git remote add origin https://github.com/rajibdeb25062000-png/docufilm-ai.git
+git fetch origin main
+git reset --soft FETCH_HEAD
+git checkout FETCH_HEAD -- LICENSE
+git add -A && git commit -m "DocuFilm AI: long-form documentary studio (Kotlin + Compose)"
+git push -u origin main
